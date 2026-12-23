@@ -32,7 +32,7 @@
     "@hotwired/stimulus": "^3.2.2",
     "@hotwired/turbo": "^8.0.23",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.16",
+    "hono": "^4.13.26",
     "workbox-precaching": "^7.4.1"
   },
   "overrides": {
